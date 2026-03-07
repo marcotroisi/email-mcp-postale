@@ -1,0 +1,52 @@
+{
+  "accounts": [
+    {
+      "name": "Sohrab (NoscAi)",
+      "email": "sohrab@nosc.ai",
+      "imap_host": "mail.postale.io",
+      "imap_port": 993,
+      "smtp_host": "mail.postale.io",
+      "smtp_port": 465,
+      "username": "sohrab@nosc.ai",
+      "password": "YOUR_PASSWORD_HERE"
+    },
+    {
+      "name": "Support",
+      "email": "support@nosc.ai",
+      "imap_host": "mail.postale.io",
+      "imap_port": 993,
+      "smtp_host": "mail.postale.io",
+      "smtp_port": 465,
+      "username": "support@nosc.ai",
+      "password": "YOUR_PASSWORD_HERE"
+    },
+    {
+      "name": "Info",
+      "email": "info@nosc.ai",
+      "imap_host": "mail.postale.io",
+      "imap_port": 993,
+      "smtp_host": "mail.postale.io",
+      "smtp_port": 465,
+      "username": "info@nosc.ai",
+      "password": "YOUR_PASSWORD_HERE"
+    }
+  ],
+  "categories": {
+    "needs_reply": {
+      "label": "Braucht Antwort",
+      "description": "E-Mails, die eine persönliche Antwort erfordern"
+    },
+    "fyi": {
+      "label": "Zur Kenntnis",
+      "description": "Informationen, keine Aktion nötig"
+    },
+    "spam_newsletter": {
+      "label": "Unwichtig / Newsletter",
+      "description": "Newsletter, Marketing, Spam — kann archiviert werden"
+    },
+    "urgent": {
+      "label": "Dringend",
+      "description": "Zeitkritische E-Mails, die sofortige Aufmerksamkeit erfordern"
+    }
+  }
+}
